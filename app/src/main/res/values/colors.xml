@@ -1,0 +1,11 @@
+<resources>
+    <color name="xc_bg">#0B0D12</color>
+    <color name="xc_bg_soft">#141824</color>
+    <color name="xc_panel">#CC10131C</color>
+    <color name="xc_white">#FFFFFFFF</color>
+    <color name="xc_white_dim">#CCFFFFFF</color>
+    <color name="xc_accent">#7CE7FF</color>
+    <color name="xc_green">#57D38C</color>
+    <color name="xc_tile">#33FFFFFF</color>
+    <color name="xc_tile_selected">#66FFFFFF</color>
+</resources>
