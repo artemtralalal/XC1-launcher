@@ -28,8 +28,23 @@ jobs:
       - name: Build debug APK
         run: gradle assembleDebug
 
-      - name: Upload APK
+      - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: xc1-launcher-debug
           path: app/build/outputs/apk/debug/*.apk
+
+      - name: Publish Release
+        uses: softprops/action-gh-release@v2
+        if: github.ref == 'refs/heads/main'
+        with:
+          tag_name: latest
+          name: "XC1 Launcher Latest"
+          prerelease: false
+          make_latest: true
+          body: |
+            Автоматическая сборка XC1 Launcher.
+
+            - APK прикреплён к этому релизу.
+            - Релиз обновляется при каждом новом пуше в `main`.
+          files: app/build/outputs/apk/debug/*.apk
