@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">XC1 Console</string>
+    <string name="welcome_title">XC1 console</string>
+    <string name="choose_language">Выберите язык</string>
+    <string name="system_language">Системный</string>
+    <string name="accept">Принять</string>
+    <string name="next">Далее</string>
+    <string name="skip">Пропустить</string>
+    <string name="start_work">Начать работу</string>
+    <string name="choose_time">Настройка времени</string>
+    <string name="time_device">Время устройства</string>
+    <string name="time_us">US English (США)</string>
+    <string name="gamepad_setup">Настройка геймпада</string>
+    <string name="searching_gamepad">Поиск геймпада…</string>
+    <string name="gamepad_connected">Геймпад подключён</string>
+    <string name="all_apps">Все приложения</string>
+    <string name="pc_desktop">Рабочий стол ПК</string>
+    <string name="play">Играть</string>
+    <string name="launch_app">Запустить приложение</string>
+    <string name="loading_app">Загрузка приложения…</string>
+    <string name="loading_game">Загрузка игры…</string>
+    <string name="music">Музыка</string>
+    <string name="add_music">Добавить музыку</string>
+    <string name="add_to_desktop">Добавить на рабочий стол</string>
+    <string name="add_to_console">На главный экран консоли</string>
+    <string name="settings">Настройки</string>
+</resources>
